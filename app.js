@@ -18,7 +18,7 @@ var completedTasksHolder=document.getElementById("completed-tasks");//completed-
 var createNewTaskElement=function(taskString){
 
     var listItem=document.createElement("li");
-    listItem.classList.add('task-item');
+    listItem.classList.add('tasks__item');
 
     //input (checkbox)
     var checkBox=document.createElement("input");//checkbx
@@ -34,20 +34,20 @@ var createNewTaskElement=function(taskString){
     var deleteButtonImg=document.createElement("img");//delete button image
 
     label.innerText=taskString;
-    label.className='task-label';
+    label.className='tasks__label';
 
     //Each elements, needs appending
     checkBox.type="checkbox";
-    checkBox.classList.add('task-checkbox')
+    checkBox.classList.add('tasks__checkbox')
     editInput.type="text";
-    editInput.className="task-input";
+    editInput.className="tasks__input";
 
     editButton.innerText="Edit"; //innerText encodes special characters, HTML does not.
-    editButton.classList.add('button', 'edit');
+    editButton.classList.add('tasks__button', 'tasks__button_edit');
 
-    deleteButton.classList.add('button', 'delete');
+    deleteButton.classList.add('tasks__button', 'tasks__button_delete');
     deleteButtonImg.src='./remove.svg';
-    deleteButtonImg.classList.add('button-image');
+    deleteButtonImg.classList.add('tasks__button-image');
     deleteButtonImg.alt = 'Delete.';
     deleteButton.appendChild(deleteButtonImg);
 
@@ -88,12 +88,12 @@ var editTask=function(){
 
     var editInput=listItem.querySelector('input[type=text]');
     var label=listItem.querySelector("label");
-    var editBtn=listItem.querySelector(".edit");
-    var containsClass=listItem.classList.contains("edit-mode");
-    //If class of the parent is .edit-mode
+    var editBtn=listItem.querySelector(".tasks__button_edit");
+    var containsClass=listItem.classList.contains("tasks__item_edit-mode");
+    //If class of the parent is .tasks__item_edit-mode
     if(containsClass){
 
-        //switch to .edit-mode
+        //switch to .tasks__item_edit-mode
         //label becomes the inputs value.
         label.innerText=editInput.value;
         editBtn.innerText="Edit";
@@ -102,8 +102,8 @@ var editTask=function(){
         editBtn.innerText="Save";
     }
 
-    //toggle .edit-mode on the parent.
-    listItem.classList.toggle("edit-mode");
+    //toggle .tasks__item_edit-mode on the parent.
+    listItem.classList.toggle("tasks__item_edit-mode");
 };
 
 
@@ -160,8 +160,8 @@ var bindTaskEvents=function(taskListItem,checkBoxEventHandler){
     console.log("bind list item events");
 //select ListItems children
     var checkBox=taskListItem.querySelector("input[type=checkbox]");
-    var editButton=taskListItem.querySelector("button.edit");
-    var deleteButton=taskListItem.querySelector("button.delete");
+    var editButton=taskListItem.querySelector(".tasks__button_edit");
+    var deleteButton=taskListItem.querySelector(".tasks__button_delete");
 
 
     //Bind editTask to edit button.

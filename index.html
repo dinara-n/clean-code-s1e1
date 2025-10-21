@@ -7,47 +7,47 @@
   </head>
   <body class="page">
     <section class="extra-info">
-      <img class="extra-info-image" src="./eisenhower-matrix.jpg" alt="The Eisenhower matrix. How to make decisions on what's urgent and important: 1. If it's urgent and important, do it. 2. If it's not urgent but important, plan it. 3. If it's urgent but not important, delegate it. 4. If it's not urgent and not important, elimitate it.">
-      <a class="extra-info-link" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
+      <img class="extra-info__image" src="./eisenhower-matrix.jpg" alt="The Eisenhower matrix. How to make decisions on what's urgent and important: 1. If it's urgent and important, do it. 2. If it's not urgent but important, plan it. 3. If it's urgent but not important, delegate it. 4. If it's not urgent and not important, elimitate it.">
+      <a class="extra-info__link" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
     </section>
     <div class="centering-wrapper">
-      <section id="add-task">
-        <label class="section-title" for="new-task">Add Item</label>
-        <div class="task-row-wrapper">
-          <input id="new-task"class="task-input new-task" type="text">
-          <button class="button">Add</button>
+      <section class="tasks" id="add-task">
+        <label class="tasks__title" for="new-task">Add Item</label>
+        <div class="tasks__row-wrapper">
+          <input id="new-task"class="tasks__input tasks__input_new" type="text">
+          <button class="tasks__button">Add</button>
         </div>
       </section>
-      <h3 class="section-title">Todo</h3>
-      <ul class="incomplete-tasks" id="incomplete-tasks">
-        <li class="task-item">
-          <input class="task-checkbox" type="checkbox">
-          <label class="task-label">Pay Bills</label>
-          <input type="text" class="task-input">
-          <button class="button edit">Edit</button>
-          <button class="button delete">
-            <img class="button-image" src="./remove.svg" alt="Delete.">
+      <h3 class="tasks__title">Todo</h3>
+      <ul class="tasks tasks_incomplete" id="incomplete-tasks">
+        <li class="tasks__item">
+          <input class="tasks__checkbox" type="checkbox">
+          <label class="tasks__label">Pay Bills</label>
+          <input type="text" class="tasks__input">
+          <button class="tasks__button tasks__button_edit">Edit</button>
+          <button class="tasks__button tasks__button_delete">
+            <img class="tasks__button-image" src="./remove.svg" alt="Delete.">
           </button>
         </li>
-        <li class="task-item edit-mode">
-          <input class="task-checkbox" type="checkbox">
-          <label class="task-label">Go Shopping</label>
-          <input type="text" value="Go Shopping" class="task-input">
-          <button class="button edit">Save</button>
-          <button class="button delete">
-            <img class="button-image" src="./remove.svg" alt="Delete.">
+        <li class="tasks__item tasks__item_edit-mode">
+          <input class="tasks__checkbox" type="checkbox">
+          <label class="tasks__label">Go Shopping</label>
+          <input type="text" value="Go Shopping" class="tasks__input">
+          <button class="tasks__button tasks__button_edit">Save</button>
+          <button class="tasks__button tasks__button_delete">
+            <img class="tasks__button-image" src="./remove.svg" alt="Delete.">
           </button>
         </li>
       </ul>
-      <h3 class="section-title">Completed</h3>
-      <ul class="completed-tasks" id="completed-tasks">
-        <li class="task-item">
-          <input class="task-checkbox" type="checkbox" checked>
-          <label class="task-label">See the Doctor</label>
-          <input type="text" class="task-input">
-          <button class="button edit">Edit</button>
-          <button class="button delete">
-            <img class="button-image" src="./remove.svg" alt="Delete.">
+      <h3 class="tasks__title">Completed</h3>
+      <ul class="tasks tasks_completed" id="completed-tasks">
+        <li class="tasks__item">
+          <input class="tasks__checkbox" type="checkbox" checked>
+          <label class="tasks__label">See the Doctor</label>
+          <input type="text" class="tasks__input">
+          <button class="tasks__button tasks__button_edit">Edit</button>
+          <button class="tasks__button tasks__button_delete">
+            <img class="tasks__button-image" src="./remove.svg" alt="Delete.">
           </button>
         </li>
       </ul>
